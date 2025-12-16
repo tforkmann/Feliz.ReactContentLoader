@@ -9,17 +9,17 @@ type ReactContentLoader =
     /// Creates a new ReactContentLoader component.
 
     static member inline contentLoader (props: IReactContentLoaderProp seq) =
-        Interop.reactApi.createElement (Interop.ReactContentLoader, createObj !!props)
+        ReactLegacy.createElement (Interop.ReactContentLoader, createObj !!props)
     static member inline facebook (props: IReactContentLoaderProp seq) =
-        Interop.reactApi.createElement (Interop.Facebook, createObj !!props)
+        ReactLegacy.createElement (Interop.Facebook, createObj !!props)
     static member inline instagram (props: IReactContentLoaderProp seq) =
-        Interop.reactApi.createElement (Interop.Instagram, createObj !!props)
+        ReactLegacy.createElement (Interop.Instagram, createObj !!props)
     static member inline code (props: IReactContentLoaderProp seq) =
-        Interop.reactApi.createElement (Interop.Code, createObj !!props)
+        ReactLegacy.createElement (Interop.Code, createObj !!props)
     static member inline list (props: IReactContentLoaderProp seq) =
-        Interop.reactApi.createElement (Interop.Instagram, createObj !!props)
+        ReactLegacy.createElement (Interop.Instagram, createObj !!props)
     static member inline bulletList (props: IReactContentLoaderProp seq) =
-        Interop.reactApi.createElement (Interop.BulletList, createObj !!props)
+        ReactLegacy.createElement (Interop.BulletList, createObj !!props)
 
     // Basic Props
 
